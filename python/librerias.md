@@ -11,5 +11,5 @@ Evita que tengas que programar desde cero algoritmos matemáticos complejos, par
 - **El infierno de dependencias (** **Dependency Bloat** **):** Instalar librerías gigantescas para usar una sola función chica, aumentando innecesariamente el peso del entorno virtual o de la imagen Docker.
 - **Confundirla con un framework:** Querer forzar una librería para que dicte la arquitectura de toda tu aplicación, o al revés, pelear contra un framework tratándolo como si fuera una librería suelta.
 
-- [[15.10.1 pydpf|pydpf]]
-- [[15.10.2 folium|folium]]
+- [[pydpf|pydpf]]
+- [[folium|folium]]

@@ -12,7 +12,7 @@ Resuelve el **"código espagueti" y la duplicación**: evita que tengas un únic
 - **Importación circular (** **circular import** **):** Pasa cuando el archivo `A.py` importa a `B.py`, y a su vez `B.py` necesita importar a `A.py`. Python se marea intentando resolver cuál cargar primero y el programa se cuelga con un `ImportError` antes de arrancar.
 - **Pisar nombres nativos:** Crear un archivo llamado `math.py`, `random.py` o `json.py`. Cuando hagas `import json`, Python va a cargar tu archivo vacío en vez del módulo oficial de Python y va a romper todo.
 
-- [[15.9.1. re|re]]
-- [[15.9.2. pathlib|pathlib]]
-- [[15.9.3. math|math]]
-- [[15.9.4. base64|base64]]
+- [[re|re]]
+- [[pathlib|pathlib]]
+- [[math|math]]
+- [[base64|base64]]
