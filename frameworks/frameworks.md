@@ -9,4 +9,4 @@ Evita que reinventes la arquitectura básica (ciclo de vida, manejo de conexione
 
 ## Listado de frameworks
 
-[[14.1. streamlit]]
+[[streamlit]]
