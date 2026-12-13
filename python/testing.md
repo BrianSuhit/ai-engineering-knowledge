@@ -11,7 +11,7 @@ Resuelve la falta de verificación automática, repetible y aislada sobre tu có
 3. **Cero duplicación al preparar entornos:** Permite reutilizar la preparación de datos, conexiones o archivos temporales en múltiples pruebas sin copiar y pegar la misma lógica de arranque en cada una.
 4. **Cobertura de múltiples casos sin repetir tests:** Evita escribir diez funciones distintas para probar la misma lógica con diferentes entradas y salidas esperadas, permitiendo correr una sola definición sobre varios escenarios a la vez.
 
-## Ejemplo práctico
+## Funcionamientos
 
 ### Diseño
 
@@ -86,3 +86,7 @@ def test_sumar():
 - **Objetos mutables en `@pytest.mark.parametrize`:** Los parámetros se pasan tal cual, sin copiarse; si pasás una lista o un diccionario y un test lo muta, esa modificación afecta a las llamadas siguientes.
 - **Múltiples cambios de estado antes de `yield`:** Si una *fixture* ejecuta varios pasos que modifican estado antes del `yield` y uno lanza una excepción, el código de limpieza posterior al `yield` no se ejecuta; conviene limitar cada *fixture* a una sola acción de estado junto con su limpieza.
 - **`usefixtures` sobre fixtures e imports directos:** `@pytest.mark.usefixtures` no funciona aplicado sobre funciones de *fixture*. Tampoco conviene importar *fixtures* desde otros módulos porque las registra como definidas en ese archivo; para compartirlas se usa `conftest.py` o `pytest_plugins`.
+
+## Documentación oficial
+
+> [pytest — Guía de inicio](https://docs.pytest.org/en/stable/getting-started.html)
