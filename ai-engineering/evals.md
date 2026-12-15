@@ -126,4 +126,3 @@ uv run python eval_basico.py
 ## Documentación oficial
 
 > [Pydantic Evals — Documentación](https://pydantic.dev/docs/ai/evals/evals/)
-

@@ -1,17 +1,16 @@
-## **Python** 
+## Python
 
 es un lenguaje de programación interpretado, de alto nivel, de propósito general, multiplataforma y multiparadigma.
 
-### **¿Por qué se usa en IA?** 
+## ¿Por qué se usa en IA?
 
  Se consolidó como el lenguaje referente en Inteligencia Artificial debido a su **sintaxis limpia y altamente legible** que permite construir prototipos en poco tiempo, sumado a un **ecosistema masivo de librerías especializadas** para computación científica, procesamiento de datos y *Machine Learning*.
 
 - **Ventajas principales:** Curva de aprendizaje rápida, gran versatilidad, velocidad de desarrollo y una enorme comunidad activa.
 - **Limitaciones:** Menor velocidad de ejecución en comparación con lenguajes compilados de bajo nivel y un mayor consumo de memoria en tiempo de ejecución.
 
----
 
-### **Características Generales**
+## Características Generales
 
 - **Interpretado (o semi-interpretado):** El código se traduce a un *bytecode* intermedio en tiempo de ejecución mediante un intérprete, evitando la etapa de compilación previa a código máquina.
 - **Alto nivel:** Abstrae la gestión manual de memoria y los detalles físicos del hardware.

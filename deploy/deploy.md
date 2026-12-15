@@ -27,3 +27,7 @@ Resuelve la **inutilidad práctica del código confinado al entorno de desarroll
 Tratar el despliegue de una app de IA como si fuera una web tradicional de CRUD, **ignorando la latencia, el bloqueo de hilos y la falta de streaming**. Un LLM tarda varios segundos en generar una respuesta completa; si desplegás un servidor síncrono estándar sin streaming (*Server-Sent Events*), el usuario se queda mirando una pantalla congelada y la conexión suele caer por *timeout* del servidor o del proxy. 
 
  La segunda trampa crítica es el **estado en memoria volátil**: guardar historiales de chat o colecciones vectoriales en la memoria del contenedor sin usar volúmenes persistentes o bases de datos externas, haciendo que al reiniciar el servidor o actualizar la imagen se pierda toda la información.
+
+## Temas relacionados
+
+- [[deploy/docker|Docker]]

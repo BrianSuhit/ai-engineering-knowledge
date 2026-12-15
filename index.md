@@ -1,4 +1,4 @@
-# AI Engineering Knowledge
+# Backend + AI Knowledge
 
 >*"AI won't replace humans — but humans with AI will replace humans without AI."* 
 > — **Karim Lakhani (2023)**
@@ -16,16 +16,14 @@ Nada de escribir biblias aca. El objetivo de este espacio es:
 
 ## mapa de entrada 
 
-- [[que es ai engineering|Qué es AI Engineering]]
-- [[llm|LLM]]
-- [[ai-augmented development|AI-Augmented Development]]
-- [[prompt engineering|Prompt Engineering]]
-- [[rag|RAG]]
-- [[agentic ai|Agentic ia]]
-- [[context engineering|Context Engineering]]
-- [[skills|Skills]]
-- [[mcp|MCP]]
-- [[guardrails|Guardrails]]
-- [[evals|Evals]]
-- [[deploy|Deploy]]
-- [[observation and tracing|Observation and Tracing]]
+### Lenguaje
+- [[python/python|Python]]
+
+### Backend
+- [[backend/backend|Backend]]
+
+### AI Engineering
+- [[ai-engineering/ai-engineering|AI Engineering]]
+
+### Deploy
+- [[deploy/deploy|Deploy]]
